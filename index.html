@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yanındayım 🌼</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Pacifico&family=Caveat:wght@500;700&display=swap">
+<style>
+:root{--bg1:#fff1f5;--bg2:#fff8e1;--card:rgba(255,255,255,.82);--ink:#5b3a45;--soft:#a37d8a;--pink:#ff8fb1;--pink2:#ffc2d6;--yel:#ffd54a;--brown:#8b5a44;--line:#ffd9e5;--shadow:0 10px 26px rgba(255,120,160,.2);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1a24;--bg2:#2b2418;--card:rgba(60,40,52,.85);--ink:#ffeaf1;--soft:#d9aebf;--pink:#ff9dbb;--pink2:#7a3d56;--yel:#ffd54a;--brown:#e3b49c;--line:#5a3a4c;--shadow:0 10px 26px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg1:#2a1a24;--bg2:#2b2418;--card:rgba(60,40,52,.85);--ink:#ffeaf1;--soft:#d9aebf;--pink:#ff9dbb;--pink2:#7a3d56;--yel:#ffd54a;--brown:#e3b49c;--line:#5a3a4c;--shadow:0 10px 26px rgba(0,0,0,.4)}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;color:var(--ink);font-family:Nunito,"Trebuchet MS",sans-serif;line-height:1.7;background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed;overflow-x:hidden}
+main,nav{position:relative;z-index:2}
+main{max-width:620px;margin:0 auto;padding:0 18px 70px}
+section{margin:44px 0}
+h2{font-family:Pacifico,cursive;font-weight:normal;font-size:1.6rem;margin:0 0 4px;color:var(--pink);text-align:center}
+.sub{text-align:center;color:var(--soft);font-family:Caveat,cursive;font-size:1.3rem;margin:0 0 16px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);display:flex;gap:6px;overflow-x:auto;padding:9px 12px;background:var(--card);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.85rem;padding:5px 13px;border-radius:99px;background:var(--pink2)}
+.hero{text-align:center;padding:30px 0 0}
+#daisy{width:200px;height:200px;animation:bob 3.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+.hero h1{font-family:Pacifico,cursive;font-weight:normal;font-size:2.2rem;line-height:1.3;margin:6px 0;color:var(--pink)}
+.hero p{font-family:Caveat,cursive;font-size:1.5rem;color:var(--soft);margin:6px 0}
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:22px;box-shadow:var(--shadow);backdrop-filter:blur(6px)}
+button{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:99px;padding:11px 22px;background:var(--pink);color:#fff;box-shadow:0 4px 0 rgba(200,80,120,.35);transition:transform .12s}
+button:active{transform:translateY(3px);box-shadow:none}
+button.alt{background:var(--yel);color:#6a4a10;box-shadow:0 4px 0 rgba(200,160,30,.4)}
+.center{text-align:center}
+.pop{position:fixed;pointer-events:none;z-index:50;font-size:26px;animation:pop 1.6s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(1.4);opacity:0}}
+.fall{position:fixed;top:-30px;pointer-events:none;z-index:1;opacity:.75;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(300deg)}}
+#msg{font-family:Caveat,cursive;font-size:1.7rem;line-height:1.35;min-height:3.6em;display:flex;align-items:center;justify-content:center}
+/* cup */
+.steam{display:flex;justify-content:center;gap:10px;height:34px}
+.steam i{width:6px;height:28px;border-radius:9px;background:var(--pink2);opacity:0;animation:st 2.2s ease-in-out infinite}
+.steam i:nth-child(2){animation-delay:.5s}.steam i:nth-child(3){animation-delay:1s}
+.show .steam i{opacity:.8}
+@keyframes st{50%{transform:translateY(-10px) scaleY(1.2);opacity:.2}}
+#cupmsg{min-height:3.2em;font-family:Caveat,cursive;font-size:1.5rem;margin:6px 0}
+/* fal */
+#fal{width:220px;height:220px;cursor:pointer}
+#falTxt{font-family:Caveat,cursive;font-size:1.7rem;min-height:2em;color:var(--pink)}
+/* timeline */
+.tl{border-left:3px dashed var(--pink2);margin-left:14px;padding-left:20px}
+.tl div{position:relative;margin-bottom:22px}
+.tl div::before{content:"🌼";position:absolute;left:-36px;top:-2px;font-size:1.3rem}
+.tl b{font-family:Pacifico,cursive;font-weight:normal;color:var(--pink)}
+/* reasons */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.flip{min-height:104px;border-radius:22px;background:var(--pink2);color:var(--ink);font-family:Nunito,sans-serif;padding:12px;font-size:.95rem;box-shadow:0 4px 0 rgba(200,80,120,.2);display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35}
+.flip.on{background:var(--yel);color:#5a4210}
+/* poem */
+.poem{font-family:Caveat,cursive;font-size:1.55rem;line-height:1.45;text-align:center}
+.poem h3{font-family:Pacifico,cursive;font-weight:normal;font-size:1.5rem;color:var(--pink);margin:0 0 14px}
+.poem p{margin:0 0 20px}
+.poem small{display:block;font-size:1.2rem;color:var(--soft)}
+/* envelopes */
+.env{display:block;width:100%;margin:10px 0;padding:0;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:22px;text-align:left;box-shadow:var(--shadow);overflow:hidden}
+.env .top{padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.env .body{max-height:0;overflow:hidden;transition:max-height .5s ease;padding:0 18px;font-weight:400;font-size:1.05rem}
+.env.open .body{max-height:360px;padding:0 18px 18px}
+.letter{white-space:pre-line;font-size:1.08rem}
+.sign{font-family:Caveat,cursive;font-size:1.7rem;color:var(--pink);text-align:right}
+footer{text-align:center;color:var(--soft);font-family:Caveat,cursive;font-size:1.4rem;padding:20px 0}
+</style>
+</head>
+<body>
+<nav><a href="#sarilma">Sarılma</a><a href="#kahve">Kahve</a><a href="#fal">Fal</a><a href="#hikaye">Biz</a><a href="#sebep">Sebepler</a><a href="#siir">Şiir</a><a href="#zarf">Zarflar</a><a href="#mektup">Mektup</a></nav>
+<main>
+<div class="hero">
+<svg id="daisy" viewBox="0 0 200 200" aria-label="gülen papatya"></svg>
+<h1>Ben buradayım,<br><span id="isim"></span> 🌼</h1>
+<p>Her şey yolundayken de, olmadığında da…<br>yanındayım.</p>
+<button class="alt" id="theme" style="margin-top:8px">🌙 / ☀️</button>
+</div>
+
+<section>
+<h2>Bugünün cümlesi</h2>
+<p class="sub">sana özel, her gün bir tane</p>
+<div class="card center"><div id="msg"></div><button id="nm">Bir tane daha 💌</button></div>
+</section>
+
+<section id="sarilma">
+<h2>Sarıl bana</h2>
+<p class="sub">uzaktan ama sımsıkı</p>
+<div class="card center">
+<div style="font-size:3.4rem">🫂</div>
+<p id="hugTxt" style="font-family:Caveat,cursive;font-size:1.6rem;margin:4px 0 12px">Dokun, sana sarılayım.</p>
+<button id="hug">Sarıl 💗</button>
+</div>
+</section>
+
+<section id="kahve">
+<h2>Kahveni getirdim</h2>
+<p class="sub">çay değil, kahve, biliyorum ☕</p>
+<div class="card center" id="cupBox">
+<div class="steam"><i></i><i></i><i></i></div>
+<div style="font-size:4rem;line-height:1">☕</div>
+<div id="cupmsg">Hazır, sıcak sıcak. Al bakalım.</div>
+<button id="coffee" class="alt">Bir yudum al</button>
+</div>
+</section>
+
+<section id="falS">
+<h2>Papatya falı</h2>
+<p class="sub">yapraklara dokun, bak ne diyecekler</p>
+<div class="card center">
+<svg id="fal" viewBox="0 0 200 200"></svg>
+<div id="falTxt">Bir yaprak kopar…</div>
+</div>
+</section>
+
+<section id="hikaye">
+<h2>Bizim hikâyemiz</h2>
+<p class="sub">yazılmış en güzel ses kaydı</p>
+<div class="card"><div class="tl">
+<div><b>21.57</b><br>İlk ses geldi. Saat bile o an durup bakmıştır sanırım.</div>
+<div><b>Bütün gece</b><br>Sabaha kadar konuştuk. Sanki yıllardır tanışıyormuşuz gibi, o kadar rahat, o kadar içten.</div>
+<div><b>On gün sonra</b><br>“Biz”e dönüştük. Çok hızlı, ama çok doğru.</div>
+<div><b>21 Kasım</b><br>Üç ay oldu. Ve ben hâlâ ilk günkü heyecanla ses kaydını açıyorum.</div>
+<div style="margin:0"><b>Şimdi</b><br>Bir sonraki ses kaydında buluşuruz. 💛</div>
+</div></div>
+</section>
+
+<section id="sebep">
+<h2>Seni sevmemin sebepleri</h2>
+<p class="sub">kutulara dokun, hepsi doğru</p>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="siir">
+<h2>Sana bir şiir</h2>
+<p class="sub">sadece senin için yazıldı</p>
+<div class="card poem">
+<h3>Sesin Gelince</h3>
+<p>Sesin gelince gün aydınlanır,<br>Yorgun ne varsa içimde dinlenir.<br>Bir “merhaba”dan ne çıkar derler;<br>Bende bin bahçe birden çiçek eder.</p>
+<p>Sana bir gece yazdım hece hece,<br>Her hecede bir papatya, gece gece.<br>Ne varsa dünyada güzel, saydım bir bir;<br>Hepsini topladım, adın oldu bir tek sır.</p>
+<p>Sen kahveyi seversin, çay sevmezsin,<br>Ben seni severim, bir tek sen bilmezsin.<br>Kahve de sıcaktır, sen de sıcaksın,<br>Biri fincanda kalır, sen kalbimde yaşarsın.</p>
+<p>Saat yirmi bir elli yediydi, tam,<br>Kalbim dedi ki: “Bu ses, bu kız, tamam.”<br>O gün bugündür içimde hep bahar,<br>Papatyam sensin, ne yapsın kış, ne yapsın kar.</p>
+<small>Bu şiirin her dizesi senin. 🌼</small>
+</div>
+</section>
+
+<section id="zarf">
+<h2>Açılacak zarflar</h2>
+<p class="sub">aklına bir şey gelince aç</p>
+<div id="envs"></div>
+</section>
+
+<section id="mektup">
+<h2>Mektup</h2>
+<p class="sub">en sona sakladım</p>
+<div class="card">
+<div class="letter">Biliyor musun, bizim hikâyemiz hep ses kayıtlarıyla yazıldı. Hiç telefonda konuşmadık, ama senin sesin bende bir eve dönmek gibi: tanıdık, sıcak, güvenli.
+
+21.57’de başlayan bir tanışma, sabaha kadar süren bir sohbet, sonra da çok hızlı gelen bir “biz” oldu. O gece sana güvendim, sen de bana. Bazı şeyler uzun uzun düşünülmez, sadece hissedilir. Biz de öyle hissettik.
+
+Bu yıl senin için yoğun geçecek, biliyorum. Ben sadece şunu bilmeni istiyorum: Ne yapıyor olursan ol, yanında biriyim. Her şeyi başarmak zorunda değilsin benim için, sen zaten çok değerlisin. Bir ses kaydı uzağındayım.
+
+Bu siteyi o yüzden yaptım: bir papatya, bir fincan kahve ve içten birkaç söz yanında olsun diye. Bazen çok yazamasam da seni düşünmeyi hiç bırakmadım.
+
+Şimdi bir gülümse, bana. 🌼</div>
+<p class="sign">Seni çok seven, çok özleyen</p>
+</div>
+</section>
+<footer>Papatyalar yağmurda da açar. 🌼☕💗</footer>
+</main>
+
+<script>
+(function(){
+var ISIM="Sevgilim"; // ← buraya adını yaz
+document.getElementById("isim").textContent=ISIM;
+var $=function(i){return document.getElementById(i)};
+
+$("theme").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")==="dark"||(r.getAttribute("data-theme")!=="light"&&matchMedia("(prefers-color-scheme:dark)").matches);r.setAttribute("data-theme",d?"light":"dark")};
+
+/* gülen papatya */
+function petals(total,rx,ry,filled,fill){
+var s="";for(var i=0;i<total;i++){
+var on=filled===undefined||i<filled;
+s+='<ellipse data-i="'+i+'" cx="100" cy="48" rx="'+rx+'" ry="'+ry+'" fill="'+(on?(fill||"#fff"):"none")+'" stroke="'+(on?"#ffc2d6":"#e5c6d0")+'" stroke-width="'+(on?3:2)+'" stroke-dasharray="'+(on?"0":"4 4")+'" transform="rotate('+(i*360/total)+' 100 100)"/>'}
+return s}
+$("daisy").innerHTML=petals(12,14,34)+'<circle cx="100" cy="100" r="30" fill="#ffd54a" stroke="#f1b21c" stroke-width="3"/><circle cx="90" cy="95" r="4" fill="#5b3a45"/><circle cx="110" cy="95" r="4" fill="#5b3a45"/><path d="M89 107 Q100 119 111 107" stroke="#5b3a45" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="82" cy="105" r="5" fill="#ff8fb1" opacity=".6"/><circle cx="118" cy="105" r="5" fill="#ff8fb1" opacity=".6"/>';
+
+/* düşen şeyler */
+var em=["🌼","💗","✨","🌸","☕","💛"];
+setInterval(function(){var d=document.createElement("div");d.className="fall";d.textContent=em[Math.floor(Math.random()*em.length)];d.style.left=Math.random()*100+"vw";d.style.fontSize=(14+Math.random()*14)+"px";d.style.animationDuration=(7+Math.random()*7)+"s";document.body.appendChild(d);setTimeout(function(){d.remove()},15000)},1500);
+
+function burst(e,list){
+var x=(e&&e.clientX)||innerWidth/2,y=(e&&e.clientY)||innerHeight/2;
+for(var i=0;i<14;i++){var p=document.createElement("div");p.className="pop";p.textContent=list[i%list.length];p.style.left=x+"px";p.style.top=y+"px";
+p.style.setProperty("--x",(Math.random()*240-120)+"px");p.style.setProperty("--y",(-60-Math.random()*200)+"px");document.body.appendChild(p);setTimeout(function(q){q.remove()}.bind(null,p),1700)}}
+
+/* mesajlar */
+var M=["Seni düşündüm, sonra yine seni düşündüm. Aslında hep seni düşünüyorum.","Gülümsediğinde dünyanın bir yerinde bir papatya açıyor.","Sen varsın diye bugün de güzel.","Senin sesini duymak, günümün en güzel bildirimi.","Bu gün bana hiç bir şey yapmasan bile, seni sevmeye devam ederdim.","Bir fincan kahve kadar sıcaksın hayatımda.","Sen bana iyi geliyorsun. Bunu bil yeter.","Bugün seni çok özledim. Bunu da bil.","İyi ki o gece sesin geldi, iyi ki sen geldin.","Sen yeter ki gül, gerisini ben düşünürüm.","Bir ses kaydı kadar yakınım sana, bunu unutma.","Dünyanın en tatlı kızı bugün de en tatlı halinde olsun."];
+var mi=Math.floor(Date.now()/864e5)%M.length;$("msg").textContent=M[mi];
+$("nm").onclick=function(e){var n;do{n=Math.floor(Math.random()*M.length)}while(n===mi);mi=n;$("msg").textContent=M[n];burst(e,["💌","💗"])};
+
+/* sarılma */
+var H=["Sımsıkı sarıldım. 🫂","Başını omzuma koy, buradayım.","Bir tane daha, çünkü seni seviyorum.","Dünyanın en sıcak sarılması senin.","Kokunu özledim, bu da onun yerine.","Şimdi gözlerini kapat, yanındayım."];var hi=0;
+$("hug").onclick=function(e){$("hugTxt").textContent=H[hi++%H.length];burst(e,["💗","🫂","💛"])};
+
+/* kahve */
+var C=["Hmm, çok güzel kokuyor değil mi? ☕","Bir yudum daha, sonra bana ses kaydı at.","Sütlü mü olsun, sade mi? Sen bilirsin.","Kahve soğur, ben soğumam. 💛","Bir fincan da benim için, olur mu?"];var ci=0;
+$("coffee").onclick=function(e){$("cupBox").classList.add("show");$("cupmsg").textContent=C[ci++%C.length];burst(e,["☕","✨"])};
+
+/* papatya falı */
+var F=["Seviyor…","Çok seviyor…","Hem de çok seviyor…","Deliler gibi seviyor…","Hiç sormadan seviyor…","Sonsuz seviyor…","Papatyadan bile fazla seviyor…","Her gün biraz daha seviyor…","Bir ses kaydı kadar seviyor…","Kahveden bile çok seviyor…","Seviyor, seviyor, seviyor!","Seni çok seviyor. Sonuç: Seviyor. 💗"];
+var fal=$("fal"),plucked=0,N=12;
+function drawFal(){fal.innerHTML=petals(N,14,34,N-plucked)+'<circle cx="100" cy="100" r="28" fill="#ffd54a" stroke="#f1b21c" stroke-width="3"/>'}
+drawFal();
+fal.onclick=function(e){
+if(plucked>=N){plucked=0;drawFal();$("falTxt").textContent="Yine bir yaprak kopar…";return}
+plucked++;$("falTxt").textContent=F[plucked-1];drawFal();burst(e,["🌼","💗"])};
+
+/* sebepler */
+var R=[["Sesin","Sesin, kulağıma gelen en güzel ses."],["Gülüşün","Gülüşün bütün günümü tamir ediyor."],["Güvenin","Sana ilk günden güvendim, bu çok nadir."],["Papatyaların","Papatyaları sevmen, kalbinin ne kadar güzel olduğunu gösteriyor."],["Kahve aşkın","Kahveyi sevmen bile çok tatlı."],["Gece sohbetleri","Sabaha kadar seninle konuşabilirim."],["Sen","Sadece sen olduğun için."],["Hepsi","Hepsi, daha fazlası da."]];
+var g=$("grid");R.forEach(function(r){var b=document.createElement("button");b.className="flip";b.textContent=r[0];b.onclick=function(e){var on=b.classList.toggle("on");b.textContent=on?r[1]:r[0];if(on)burst(e,["💛"])};g.appendChild(b)});
+
+/* zarflar */
+var E=[["💌","Beni özlediysen aç","Ben de seni özledim. Hem de çok. Şimdi gözlerini kapat, sana sarılıyorum, sıkı sıkı. Sonra bana bir ses kaydı at, bekliyorum. 💗"],["🌧️","Canın sıkılıyorsa aç","Her şey güzel olmak zorunda değil. Bazen sadece bir battaniye, sıcak bir kahve ve biraz sessizlik yeter. Ben de yanında, sessizce, seni seyrediyorum."],["😄","Gülmek istersen aç","Papatya kahveye demiş ki: “Sen olmasan sabahlar uyanmaz.” Kahve de papatyaya: “Sen olmasan sabahlar gülmez.” Şaka bir yana, biz de öyle. 😄"],["🌙","Uyuyamıyorsan aç","Gözlerini kapat. Sesimi hayal et: “Hayırlı geceler, güzel kız, yarın yine buradayım.” Sana iyi geceler, rüyalarında papatyalar olsun. 🌼"],["✨","Kendini güzel hissetmek istersen aç","Bil bakalım, bugün de çok güzelsin. Dışarıdan da, içeriden de. Aynaya bak ve gülümse. O gülüşün hakkı büyük."]];
+var ev=$("envs");E.forEach(function(e){var b=document.createElement("button");b.className="env";b.innerHTML='<div class="top"><b>'+e[1]+'</b><span style="font-size:1.6rem">'+e[0]+'</span></div><div class="body">'+e[2]+'</div>';b.onclick=function(x){var o=b.classList.toggle("open");if(o)burst(x,[e[0],"💗"])};ev.appendChild(b)});
+})();
+</script>
+</body>
+</html>
